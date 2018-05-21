@@ -1,0 +1,3 @@
+Welcome to the EATEST wiki!
+
+OMG ITS A FULLY FEATURED TEXT EDITOR
